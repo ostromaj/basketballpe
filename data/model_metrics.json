@@ -2,9 +2,9 @@
  "pts": {
   "label": "Points",
   "model": "hist_gradient_boosting (poisson)",
-  "samples": 37842,
+  "samples": 37903,
   "mae": 4.467,
-  "rmse": 5.848,
+  "rmse": 5.849,
   "range_80_hit_rate": 80.8,
   "walk_forward": [
    {
@@ -15,21 +15,21 @@
    },
    {
     "season": 2027,
-    "samples": 9473,
-    "mae": 4.417,
-    "rmse": 5.777
+    "samples": 9534,
+    "mae": 4.42,
+    "rmse": 5.781
    }
   ],
   "benchmark": {
    "baselines": {
-    "last_5": 4.817,
-    "last_10": 4.698,
-    "season_average": 4.688
+    "last_5": 4.818,
+    "last_10": 4.699,
+    "season_average": 4.689
    },
    "best_baseline": "season_average",
-   "best_baseline_mae": 4.688,
+   "best_baseline_mae": 4.689,
    "model_mae": 4.467,
-   "model_improvement": 0.221,
+   "model_improvement": 0.222,
    "model_improvement_pct": 4.7,
    "beats_best_baseline": true
   }
@@ -37,7 +37,7 @@
  "reb": {
   "label": "Rebounds",
   "model": "hist_gradient_boosting (poisson)",
-  "samples": 37842,
+  "samples": 37903,
   "mae": 1.846,
   "rmse": 2.431,
   "range_80_hit_rate": 81.0,
@@ -50,15 +50,15 @@
    },
    {
     "season": 2027,
-    "samples": 9473,
-    "mae": 1.815,
-    "rmse": 2.394
+    "samples": 9534,
+    "mae": 1.814,
+    "rmse": 2.393
    }
   ],
   "benchmark": {
    "baselines": {
     "last_5": 1.987,
-    "last_10": 1.936,
+    "last_10": 1.935,
     "season_average": 1.919
    },
    "best_baseline": "season_average",
@@ -72,9 +72,9 @@
  "ast": {
   "label": "Assists",
   "model": "hist_gradient_boosting (poisson)",
-  "samples": 37842,
+  "samples": 37903,
   "mae": 1.322,
-  "rmse": 1.791,
+  "rmse": 1.792,
   "range_80_hit_rate": 83.4,
   "walk_forward": [
    {
@@ -85,9 +85,9 @@
    },
    {
     "season": 2027,
-    "samples": 9473,
+    "samples": 9534,
     "mae": 1.314,
-    "rmse": 1.78
+    "rmse": 1.781
    }
   ],
   "benchmark": {
@@ -100,14 +100,14 @@
    "best_baseline_mae": 1.364,
    "model_mae": 1.322,
    "model_improvement": 0.042,
-   "model_improvement_pct": 3.1,
+   "model_improvement_pct": 3.0,
    "beats_best_baseline": true
   }
  },
  "pra": {
   "label": "PRA",
   "model": "sum of points + rebounds + assists models",
-  "samples": 37842,
+  "samples": 37903,
   "mae": 5.819,
   "rmse": 7.506,
   "range_80_hit_rate": 79.9,
@@ -120,15 +120,15 @@
    },
    {
     "season": 2027,
-    "samples": 9473,
+    "samples": 9534,
     "mae": 5.735,
-    "rmse": 7.4
+    "rmse": 7.401
    }
   ],
   "benchmark": {
    "baselines": {
     "last_5": 6.324,
-    "last_10": 6.225,
+    "last_10": 6.224,
     "season_average": 6.199
    },
    "best_baseline": "season_average",
@@ -142,9 +142,9 @@
  "min": {
   "label": "Minutes",
   "model": "hist_gradient_boosting (poisson)",
-  "samples": 37842,
-  "mae": 4.638,
-  "rmse": 6.018,
+  "samples": 37903,
+  "mae": 4.636,
+  "rmse": 6.017,
   "range_80_hit_rate": 80.2,
   "walk_forward": [
    {
@@ -155,20 +155,20 @@
    },
    {
     "season": 2027,
-    "samples": 9473,
-    "mae": 4.488,
-    "rmse": 5.804
+    "samples": 9534,
+    "mae": 4.484,
+    "rmse": 5.8
    }
   ],
   "benchmark": {
    "baselines": {
-    "last_5": 5.158,
-    "last_10": 5.259,
-    "season_average": 5.285
+    "last_5": 5.156,
+    "last_10": 5.257,
+    "season_average": 5.284
    },
    "best_baseline": "last_5",
-   "best_baseline_mae": 5.158,
-   "model_mae": 4.638,
+   "best_baseline_mae": 5.156,
+   "model_mae": 4.636,
    "model_improvement": 0.52,
    "model_improvement_pct": 10.1,
    "beats_best_baseline": true
@@ -178,102 +178,102 @@
   "pts": [
    {
     "feature": "pts_l10",
-    "importance": 0.583
+    "importance": 0.564
    },
    {
     "feature": "fga_l10",
-    "importance": 0.233
+    "importance": 0.307
    },
    {
     "feature": "pts_szn",
-    "importance": 0.193
-   },
-   {
-    "feature": "missing_pts",
-    "importance": 0.134
+    "importance": 0.239
    },
    {
     "feature": "min_l3",
-    "importance": 0.107
+    "importance": 0.133
+   },
+   {
+    "feature": "missing_pts",
+    "importance": 0.116
    },
    {
     "feature": "pts_prev",
-    "importance": 0.073
-   },
-   {
-    "feature": "min_l10",
-    "importance": 0.067
+    "importance": 0.075
    },
    {
     "feature": "pts_p36_prev",
-    "importance": 0.061
+    "importance": 0.066
+   },
+   {
+    "feature": "games_szn",
+    "importance": 0.052
    }
   ],
   "reb": [
    {
     "feature": "reb_l10",
-    "importance": 0.274
+    "importance": 0.234
    },
    {
     "feature": "reb_szn",
-    "importance": 0.132
+    "importance": 0.131
    },
    {
     "feature": "reb_p36_prev",
-    "importance": 0.068
+    "importance": 0.066
    },
    {
     "feature": "min_l3",
-    "importance": 0.052
-   },
-   {
-    "feature": "reb_prev",
-    "importance": 0.045
+    "importance": 0.042
    },
    {
     "feature": "missing_reb",
+    "importance": 0.034
+   },
+   {
+    "feature": "reb_prev",
     "importance": 0.031
    },
    {
-    "feature": "min_szn",
-    "importance": 0.024
+    "feature": "missing_min",
+    "importance": 0.019
    },
    {
-    "feature": "min_sd10",
-    "importance": 0.017
+    "feature": "opp_def_reb",
+    "importance": 0.015
    }
   ],
   "ast": [
    {
     "feature": "ast_l10",
-    "importance": 0.269
+    "importance": 0.239
    },
    {
     "feature": "ast_szn",
-    "importance": 0.124
+    "importance": 0.098
    },
    {
     "feature": "ast_p36_prev",
-    "importance": 0.041
-   },
-   {
-    "feature": "ast_prev",
-    "importance": 0.032
+    "importance": 0.04
    },
    {
     "feature": "missing_ast",
     "importance": 0.027
    },
    {
-    "feature": "min_l3",
+    "feature": "ast_prev",
     "importance": 0.024
    },
    {
-    "feature": "ast_l5",
-    "importance": 0.018
+    "feature": "min_l3",
+    "importance": 0.021
    },
    {
-    "feature": "tov_l10",
+    "feature": "ast_p36_l10",
+    "importance": 0.016
+   },
+   {
+    "feature": "games_szn",
     "importance": 0.013
    }
   ]
