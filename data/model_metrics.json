@@ -2,9 +2,9 @@
  "pts": {
   "label": "Points",
   "model": "hist_gradient_boosting (poisson)",
-  "samples": 38791,
+  "samples": 38885,
   "mae": 4.464,
-  "rmse": 5.845,
+  "rmse": 5.844,
   "range_80_hit_rate": 80.8,
   "walk_forward": [
    {
@@ -15,21 +15,21 @@
    },
    {
     "season": 2027,
-    "samples": 10422,
-    "mae": 4.413,
-    "rmse": 5.771
+    "samples": 10516,
+    "mae": 4.41,
+    "rmse": 5.767
    }
   ],
   "benchmark": {
    "baselines": {
-    "last_5": 4.815,
-    "last_10": 4.693,
-    "season_average": 4.683
+    "last_5": 4.814,
+    "last_10": 4.692,
+    "season_average": 4.682
    },
    "best_baseline": "season_average",
-   "best_baseline_mae": 4.683,
+   "best_baseline_mae": 4.682,
    "model_mae": 4.464,
-   "model_improvement": 0.219,
+   "model_improvement": 0.218,
    "model_improvement_pct": 4.7,
    "beats_best_baseline": true
   }
@@ -37,10 +37,10 @@
  "reb": {
   "label": "Rebounds",
   "model": "hist_gradient_boosting (poisson)",
-  "samples": 38791,
+  "samples": 38885,
   "mae": 1.845,
   "rmse": 2.429,
-  "range_80_hit_rate": 81.1,
+  "range_80_hit_rate": 81.0,
   "walk_forward": [
    {
     "season": 2026,
@@ -50,14 +50,14 @@
    },
    {
     "season": 2027,
-    "samples": 10422,
-    "mae": 1.812,
-    "rmse": 2.386
+    "samples": 10516,
+    "mae": 1.813,
+    "rmse": 2.387
    }
   ],
   "benchmark": {
    "baselines": {
-    "last_5": 1.985,
+    "last_5": 1.986,
     "last_10": 1.934,
     "season_average": 1.917
    },
@@ -72,9 +72,9 @@
  "ast": {
   "label": "Assists",
   "model": "hist_gradient_boosting (poisson)",
-  "samples": 38791,
-  "mae": 1.321,
-  "rmse": 1.79,
+  "samples": 38885,
+  "mae": 1.32,
+  "rmse": 1.789,
   "range_80_hit_rate": 83.4,
   "walk_forward": [
    {
@@ -85,21 +85,21 @@
    },
    {
     "season": 2027,
-    "samples": 10422,
-    "mae": 1.308,
-    "rmse": 1.774
+    "samples": 10516,
+    "mae": 1.307,
+    "rmse": 1.773
    }
   ],
   "benchmark": {
    "baselines": {
     "last_5": 1.4,
-    "last_10": 1.369,
+    "last_10": 1.368,
     "season_average": 1.361
    },
    "best_baseline": "season_average",
    "best_baseline_mae": 1.361,
-   "model_mae": 1.321,
-   "model_improvement": 0.04,
+   "model_mae": 1.32,
+   "model_improvement": 0.041,
    "model_improvement_pct": 3.0,
    "beats_best_baseline": true
   }
@@ -107,9 +107,9 @@
  "pra": {
   "label": "PRA",
   "model": "sum of points + rebounds + assists models",
-  "samples": 38791,
-  "mae": 5.815,
-  "rmse": 7.5,
+  "samples": 38885,
+  "mae": 5.814,
+  "rmse": 7.499,
   "range_80_hit_rate": 79.9,
   "walk_forward": [
    {
@@ -120,21 +120,21 @@
    },
    {
     "season": 2027,
-    "samples": 10422,
-    "mae": 5.727,
-    "rmse": 7.385
+    "samples": 10516,
+    "mae": 5.725,
+    "rmse": 7.383
    }
   ],
   "benchmark": {
    "baselines": {
     "last_5": 6.32,
-    "last_10": 6.218,
-    "season_average": 6.192
+    "last_10": 6.217,
+    "season_average": 6.19
    },
    "best_baseline": "season_average",
-   "best_baseline_mae": 6.192,
-   "model_mae": 5.815,
-   "model_improvement": 0.377,
+   "best_baseline_mae": 6.19,
+   "model_mae": 5.814,
+   "model_improvement": 0.376,
    "model_improvement_pct": 6.1,
    "beats_best_baseline": true
   }
@@ -142,9 +142,9 @@
  "min": {
   "label": "Minutes",
   "model": "hist_gradient_boosting (poisson)",
-  "samples": 38791,
+  "samples": 38885,
   "mae": 4.631,
-  "rmse": 6.008,
+  "rmse": 6.007,
   "range_80_hit_rate": 80.2,
   "walk_forward": [
    {
@@ -155,21 +155,21 @@
    },
    {
     "season": 2027,
-    "samples": 10422,
-    "mae": 4.479,
-    "rmse": 5.784
+    "samples": 10516,
+    "mae": 4.477,
+    "rmse": 5.783
    }
   ],
   "benchmark": {
    "baselines": {
-    "last_5": 5.15,
-    "last_10": 5.247,
-    "season_average": 5.278
+    "last_5": 5.149,
+    "last_10": 5.246,
+    "season_average": 5.277
    },
    "best_baseline": "last_5",
-   "best_baseline_mae": 5.15,
+   "best_baseline_mae": 5.149,
    "model_mae": 4.631,
-   "model_improvement": 0.519,
+   "model_improvement": 0.518,
    "model_improvement_pct": 10.1,
    "beats_best_baseline": true
   }
@@ -178,103 +178,103 @@
   "pts": [
    {
     "feature": "pts_l10",
-    "importance": 0.485
+    "importance": 0.484
    },
    {
     "feature": "fga_l10",
-    "importance": 0.294
+    "importance": 0.246
    },
    {
     "feature": "pts_szn",
-    "importance": 0.23
+    "importance": 0.198
    },
    {
     "feature": "missing_pts",
-    "importance": 0.115
+    "importance": 0.129
    },
    {
     "feature": "min_l3",
-    "importance": 0.113
-   },
-   {
-    "feature": "pts_prev",
-    "importance": 0.067
-   },
-   {
-    "feature": "pts_p36_prev",
-    "importance": 0.058
+    "importance": 0.123
    },
    {
     "feature": "min_l10",
-    "importance": 0.052
+    "importance": 0.078
+   },
+   {
+    "feature": "pts_prev",
+    "importance": 0.063
+   },
+   {
+    "feature": "pts_p36_prev",
+    "importance": 0.059
    }
   ],
   "reb": [
    {
     "feature": "reb_l10",
-    "importance": 0.301
+    "importance": 0.244
    },
    {
     "feature": "reb_szn",
-    "importance": 0.163
+    "importance": 0.137
    },
    {
     "feature": "reb_p36_prev",
-    "importance": 0.083
-   },
-   {
-    "feature": "reb_prev",
-    "importance": 0.05
+    "importance": 0.053
    },
    {
     "feature": "min_l3",
-    "importance": 0.049
+    "importance": 0.042
    },
    {
     "feature": "missing_reb",
-    "importance": 0.028
+    "importance": 0.037
+   },
+   {
+    "feature": "reb_prev",
+    "importance": 0.035
    },
    {
     "feature": "reb_l5",
-    "importance": 0.017
+    "importance": 0.022
    },
    {
-    "feature": "games_szn",
-    "importance": 0.016
+    "feature": "missing_min",
+    "importance": 0.017
    }
   ],
   "ast": [
    {
     "feature": "ast_l10",
-    "importance": 0.24
+    "importance": 0.259
    },
    {
     "feature": "ast_szn",
-    "importance": 0.098
+    "importance": 0.111
    },
    {
     "feature": "ast_p36_prev",
-    "importance": 0.034
+    "importance": 0.043
    },
    {
     "feature": "missing_ast",
-    "importance": 0.032
-   },
-   {
-    "feature": "min_l3",
-    "importance": 0.024
+    "importance": 0.035
    },
    {
     "feature": "ast_prev",
     "importance": 0.019
    },
    {
-    "feature": "opp_def_ast",
-    "importance": 0.017
+    "feature": "min_l3",
+    "importance": 0.018
    },
    {
     "feature": "ast_p36_l10",
-    "importance": 0.013
+    "importance": 0.012
+   },
+   {
+    "feature": "ast_l5",
+    "importance": 0.012
    }
   ]
  }
